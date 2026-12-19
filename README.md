@@ -8,3 +8,5 @@ Siguiendo las buenas prácticas recomendadas aquí: https://github.com/Klerith/f
 
 Habilidades usadas
 npx skills@latest agregar Klerith/fernando-skills
+
+Hola Mundo
